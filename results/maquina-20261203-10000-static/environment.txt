@@ -1,0 +1,104 @@
+Collected at (UTC): 2026-12-03T21:04:08Z
+Linux exati-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR-000686 6.14.0-33-generic #33~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep 19 17:02:30 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Linux Mint"
+VERSION="22.2 (Zara)"
+ID=linuxmint
+ID_LIKE="ubuntu debian"
+PRETTY_NAME="Linux Mint 22.2"
+VERSION_ID="22.2"
+HOME_URL="https://www.linuxmint.com/"
+SUPPORT_URL="https://forums.linuxmint.com/"
+BUG_REPORT_URL="http://linuxmint-troubleshooting-guide.readthedocs.io/en/latest/"
+PRIVACY_POLICY_URL="https://www.linuxmint.com/"
+VERSION_CODENAME=zara
+UBUNTU_CODENAME=noble
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 7 7435HS
+CPU family:                              25
+Model:                                   68
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Stepping:                                1
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      48%
+CPU max MHz:                             4553.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                6187.76
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap
+Virtualization:                          AMD-V
+L1d cache:                               256 KiB (8 instances)
+L1i cache:                               256 KiB (8 instances)
+L2 cache:                                4 MiB (8 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-15
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsx async abort:           Not affected
+               total        used        free      shared  buff/cache   available
+Mem:     67235053568  9531637760 42833092608   281403392 15898935296 57703415808
+Swap:     2147479552           0  2147479552
+
+Compilation configuration:
+CC=gcc
+CPPFLAGS=-D_POSIX_C_SOURCE=200809L
+CFLAGS=-O3 -march=native -std=c11 -Wall -Wextra -Wpedantic -ffp-contract=off
+OMPFLAGS=-fopenmp
+LDFLAGS=
+LDLIBS=-lm
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+OpenMP environment:
+OMP_DYNAMIC=FALSE
+OMP_PLACES=cores
+OMP_PROC_BIND=close
+OMP_SCHEDULE=static
+
+Git revision and working tree:
+0bcb257f3e43d7e1d07fc438805e9beb2c3b48f1
+ M README.md
+ M docs/llm-usage.md
+?? results/maquina-20261203-1000-dynamic-16/
+?? results/maquina-20261203-1000-guided-64/
+?? results/maquina-20261203-1000-static/
+?? results/maquina-20261203-10000-static/
+
+Source and executable SHA-256 checksums:
+d176a20417ef05f4c2782d7b5dc3687cbd8eba1368c63a77c1929f474e4a950e  Makefile
+91f20e3291b94b226bfc2ae44f8601ea956d9e984747062b6a4815b8097f0de0  src/barnes_hut.c
+b78f22a68ff0af4b5d00e62ac169ba31f54e9850b702d8492ed6136175b33a03  src/barnes_hut.h
+cc600da04bc61723420c6a31907638c1e8948e1f0634107beacc21332136a245  scripts/benchmark.sh
+1824d87aaf94cd5c0d8fa6bd33c22e40d49f1007421f7b10a2819092daa4b637  scripts/environment.sh
+94825bc164055967f3847dc78f4a8a5ee1cf5e2312a4bfde22e53418d77cf663  scripts/plot.awk
+d5f1b8b02505098b3bcb1985bb5e082455227b8442117b8e8e7c615d40a137e4  scripts/summarize.awk
+72c212cf827c86ab98635939cff567e483b245f077fbdabe96462698caae125d  scripts/validate.sh
+be20e8e7801fb31a4b91b0e729198f1ee40fbf046f842eff7fb85fc700bcf66f  tests/compare-state.awk
+ec80179b7160bff80e0b41988c382ce89bd9982ec1d7d7ae5542fab5aa5b6d2a  tests/sample.expected
+a7792f5fbb16be1b65fb8577c0190039414f3dcc2e9978f0ac29c7ff78844080  tests/sample.in
+7a50899897273a6fd958f257fc8892aa45699372239099d314ffa616897d2571  tests/single.in
+cb2f442ba40b3f0fcd1948c02d545e0abc97701d1ae3e5923edcb740918ba2da  bin/galaxy_seq
+e0dc2618b091d71c59ce9eb01dc758995bbc032c2c5001cb06d99503745ba433  bin/galaxy_omp

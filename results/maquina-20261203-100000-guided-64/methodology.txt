@@ -1,0 +1,7 @@
+REPETITIONS=5
+WARMUPS=1
+STEPS=from-input
+PROFILE=0
+THREADS=1 2 4 8 16
+8f8d36dbbbae4311f34934e89bc109ba1a4b717c2236e8473db41049f8d10e64  results/maquina-20261203-100000-guided-64/input.in
+Ordering: alternating forward/reverse configuration order per repetition

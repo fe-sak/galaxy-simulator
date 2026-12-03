@@ -1,0 +1,1 @@
+METRICS n=100000 steps=1 threads=1 seconds=0.846453125 profile=1 tree_seconds=0.082311062 aggregate_seconds=0.023012930 force_seconds=0.724886285 integrate_seconds=0.001181047 free_seconds=0.015060739

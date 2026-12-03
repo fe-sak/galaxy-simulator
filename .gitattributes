@@ -1,0 +1,7 @@
+# Use LF for project text files across Windows and Linux.
+* text=auto eol=lf
+
+# Preserve the supplied reference files byte for byte.
+/original/** -text
+
+*.pdf binary

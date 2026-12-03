@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="990" viewBox="0 0 1100 990">
+<rect width="1100" height="990" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#222">
+<text x="110" y="40" font-size="18">Wall time (seconds; mean +/- sample standard deviation)</text>
+<line x1="110.00" y1="275.00" x2="1010.00" y2="275.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="280.00" text-anchor="end">0</text>
+<line x1="110.00" y1="222.50" x2="1010.00" y2="222.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="227.50" text-anchor="end">0.78</text>
+<line x1="110.00" y1="170.00" x2="1010.00" y2="170.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="175.00" text-anchor="end">1.56</text>
+<line x1="110.00" y1="117.50" x2="1010.00" y2="117.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="122.50" text-anchor="end">2.34</text>
+<line x1="110.00" y1="65.00" x2="1010.00" y2="65.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="70.00" text-anchor="end">3.12</text>
+<line x1="110.00" y1="65.00" x2="110.00" y2="275.00" stroke="#555" stroke-dasharray="none"/>
+<line x1="110.00" y1="84.09" x2="1010.00" y2="84.09" stroke="#777" stroke-dasharray="6 4"/>
+<line x1="110.00" y1="88.22" x2="110.00" y2="85.73" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="105.00" y1="88.22" x2="115.00" y2="88.22" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="105.00" y1="85.73" x2="115.00" y2="85.73" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="110.00" cy="86.98" r="4" fill="#1769aa"/>
+<text x="110.00" y="297" text-anchor="middle">1</text>
+<line x1="110.00" y1="86.98" x2="170.00" y2="154.94" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="170.00" y1="155.93" x2="170.00" y2="153.95" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="165.00" y1="155.93" x2="175.00" y2="155.93" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="165.00" y1="153.95" x2="175.00" y2="153.95" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="170.00" cy="154.94" r="4" fill="#1769aa"/>
+<text x="170.00" y="297" text-anchor="middle">2</text>
+<line x1="170.00" y1="154.94" x2="290.00" y2="212.24" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="290.00" y1="213.15" x2="290.00" y2="211.33" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="285.00" y1="213.15" x2="295.00" y2="213.15" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="285.00" y1="211.33" x2="295.00" y2="211.33" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="290.00" cy="212.24" r="4" fill="#1769aa"/>
+<text x="290.00" y="297" text-anchor="middle">4</text>
+<line x1="290.00" y1="212.24" x2="530.00" y2="234.63" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="530.00" y1="235.35" x2="530.00" y2="233.91" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="525.00" y1="235.35" x2="535.00" y2="235.35" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="525.00" y1="233.91" x2="535.00" y2="233.91" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="530.00" cy="234.63" r="4" fill="#1769aa"/>
+<text x="530.00" y="297" text-anchor="middle">8</text>
+<line x1="530.00" y1="234.63" x2="1010.00" y2="234.35" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="1010.00" y1="238.69" x2="1010.00" y2="230.00" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="1005.00" y1="238.69" x2="1015.00" y2="238.69" stroke="#1769aa" stroke-dasharray="none"/>
+<line x1="1005.00" y1="230.00" x2="1015.00" y2="230.00" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="1010.00" cy="234.35" r="4" fill="#1769aa"/>
+<text x="1010.00" y="297" text-anchor="middle">16</text>
+<text x="560" y="320" text-anchor="middle">Threads</text>
+<text x="110" y="340" font-size="12">Blue: OpenMP. Dashed: sequential time.</text>
+<text x="110" y="360" font-size="18">Speedup relative to sequential baseline</text>
+<line x1="110.00" y1="595.00" x2="1010.00" y2="595.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="600.00" text-anchor="end">0</text>
+<line x1="110.00" y1="542.50" x2="1010.00" y2="542.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="547.50" text-anchor="end">4.4</text>
+<line x1="110.00" y1="490.00" x2="1010.00" y2="490.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="495.00" text-anchor="end">8.8</text>
+<line x1="110.00" y1="437.50" x2="1010.00" y2="437.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="442.50" text-anchor="end">13.2</text>
+<line x1="110.00" y1="385.00" x2="1010.00" y2="385.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="390.00" text-anchor="end">17.6</text>
+<line x1="110.00" y1="385.00" x2="110.00" y2="595.00" stroke="#555" stroke-dasharray="none"/>
+<line x1="110.00" y1="583.07" x2="1010.00" y2="404.09" stroke="#777" stroke-dasharray="6 4"/>
+<circle cx="110.00" cy="582.89" r="4" fill="#1769aa"/>
+<text x="110.00" y="617" text-anchor="middle">1</text>
+<line x1="110.00" y1="582.89" x2="170.00" y2="576.03" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="170.00" cy="576.03" r="4" fill="#1769aa"/>
+<text x="170.00" y="617" text-anchor="middle">2</text>
+<line x1="170.00" y1="576.03" x2="290.00" y2="558.70" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="290.00" cy="558.70" r="4" fill="#1769aa"/>
+<text x="290.00" y="617" text-anchor="middle">4</text>
+<line x1="290.00" y1="558.70" x2="530.00" y2="538.57" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="530.00" cy="538.57" r="4" fill="#1769aa"/>
+<text x="530.00" y="617" text-anchor="middle">8</text>
+<line x1="530.00" y1="538.57" x2="1010.00" y2="538.97" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="1010.00" cy="538.97" r="4" fill="#1769aa"/>
+<text x="1010.00" y="617" text-anchor="middle">16</text>
+<text x="560" y="640" text-anchor="middle">Threads</text>
+<text x="110" y="660" font-size="12">Blue: OpenMP. Dashed: ideal scaling.</text>
+<text x="110" y="680" font-size="18">Efficiency (speedup / threads)</text>
+<line x1="110.00" y1="915.00" x2="1010.00" y2="915.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="920.00" text-anchor="end">0</text>
+<line x1="110.00" y1="862.50" x2="1010.00" y2="862.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="867.50" text-anchor="end">0.279</text>
+<line x1="110.00" y1="810.00" x2="1010.00" y2="810.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="815.00" text-anchor="end">0.558</text>
+<line x1="110.00" y1="757.50" x2="1010.00" y2="757.50" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="762.50" text-anchor="end">0.838</text>
+<line x1="110.00" y1="705.00" x2="1010.00" y2="705.00" stroke="#ddd" stroke-dasharray="none"/>
+<text x="95" y="710.00" text-anchor="end">1.12</text>
+<line x1="110.00" y1="705.00" x2="110.00" y2="915.00" stroke="#555" stroke-dasharray="none"/>
+<line x1="110.00" y1="726.98" x2="1010.00" y2="726.98" stroke="#777" stroke-dasharray="6 4"/>
+<circle cx="110.00" cy="724.09" r="4" fill="#1769aa"/>
+<text x="110.00" y="937" text-anchor="middle">1</text>
+<line x1="110.00" y1="724.09" x2="170.00" y2="765.51" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="170.00" cy="765.51" r="4" fill="#1769aa"/>
+<text x="170.00" y="937" text-anchor="middle">2</text>
+<line x1="170.00" y1="765.51" x2="290.00" y2="772.01" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="290.00" cy="772.01" r="4" fill="#1769aa"/>
+<text x="290.00" y="937" text-anchor="middle">4</text>
+<line x1="290.00" y1="772.01" x2="530.00" y2="803.85" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="530.00" cy="803.85" r="4" fill="#1769aa"/>
+<text x="530.00" y="937" text-anchor="middle">8</text>
+<line x1="530.00" y1="803.85" x2="1010.00" y2="859.81" stroke="#1769aa" stroke-dasharray="none"/>
+<circle cx="1010.00" cy="859.81" r="4" fill="#1769aa"/>
+<text x="1010.00" y="937" text-anchor="middle">16</text>
+<text x="560" y="960" text-anchor="middle">Threads</text>
+<text x="110" y="980" font-size="12">Blue: OpenMP. Dashed: ideal scaling.</text>
+</g></svg>
